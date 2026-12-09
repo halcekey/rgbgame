@@ -190,7 +190,7 @@
         }
 
         .copied-message {
-            color: #77ff77;
+            color: #ff7722;
             font-weight: bold;
             margin-top: 10px;
             opacity: 0;
@@ -384,16 +384,13 @@
             const modeLabel = gameMode === 'hard' ? 'Hard' : 'Normal';
             const shareText = `RGB Game (${modeLabel})
 I scored ${currentScore}%!
-
 Actual color: RGB(${currentColor.r}, ${currentColor.g}, ${currentColor.b})
 My guess: RGB(${document.getElementById('redGuess').value}, ${document.getElementById('greenGuess').value}, ${document.getElementById('blueGuess').value})
-
 Score breakdown:
 Red: ${scoreBreakdown.r}/255
 Green: ${scoreBreakdown.g}/255
 Blue: ${scoreBreakdown.b}/255
-
-Play now! halcekey.github.io/rgbgame/`;
+halcekey.github.io/rgbgame/`;
 
             if (navigator.clipboard) {
                 navigator.clipboard.writeText(shareText).then(() => {
